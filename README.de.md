@@ -13,7 +13,8 @@ Vorerst ist er für etwa 20 Personen gedacht.
 
 ## Was er kann
 
-- Beobachtet die IMAX-Säle in **Karlsruhe** (Filmpalast am ZKM) und **Leonberg** (Traumpalast).
+- Beobachtet die IMAX-Säle in **Karlsruhe** (Filmpalast am ZKM) und **Leonberg** (Traumpalast),
+  dazu die normalen Säle in Karlsruhe.
 - Meldet sich, wenn Plätze frei werden, und verlinkt direkt zum Ticketshop.
 - Zeigt den Saalplan, damit du genau siehst, was frei ist.
 - Achtet auf die besten Reihen in der Mitte. Den Bereich kannst du anpassen.
