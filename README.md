@@ -17,6 +17,7 @@ For now it is meant for about 20 people.
   plus the regular halls in Karlsruhe.
 - Reports new showings at ten more IMAX screens: Bad Oeynhausen, Berlin (two), Bochum, Dortmund,
   Düsseldorf, Frankfurt, Hamburg, Leipzig and Oberhausen. It doesn't watch single seats there.
+- Does the same for the IMAX in Prague (Flora) and shows how full each showing is.
 - Shows only the cinemas you pick.
 - Tells you when seats open up and links straight to the ticket shop.
 - Shows the seat map, so you can see exactly what is free.

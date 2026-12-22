@@ -17,6 +17,7 @@ Vorerst ist er für etwa 20 Personen gedacht.
   dazu die normalen Säle in Karlsruhe.
 - Meldet neue Vorstellungen in zehn weiteren IMAX-Sälen: Bad Oeynhausen, Berlin (zwei), Bochum,
   Dortmund, Düsseldorf, Frankfurt, Hamburg, Leipzig und Oberhausen. Einzelne Plätze beobachtet er dort nicht.
+- Macht dasselbe für das IMAX in Prag (Flora) und zeigt, wie voll jede Vorstellung ist.
 - Zeigt nur die Kinos, die du auswählst.
 - Meldet sich, wenn Plätze frei werden, und verlinkt direkt zum Ticketshop.
 - Zeigt den Saalplan, damit du genau siehst, was frei ist.
