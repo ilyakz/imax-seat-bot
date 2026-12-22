@@ -15,6 +15,9 @@ For now it is meant for about 20 people.
 
 - Watches the IMAX screens in **Karlsruhe** (Filmpalast am ZKM) and **Leonberg** (Traumpalast),
   plus the regular halls in Karlsruhe.
+- Reports new showings at ten more IMAX screens: Bad Oeynhausen, Berlin (two), Bochum, Dortmund,
+  Düsseldorf, Frankfurt, Hamburg, Leipzig and Oberhausen. It doesn't watch single seats there.
+- Shows only the cinemas you pick.
 - Tells you when seats open up and links straight to the ticket shop.
 - Shows the seat map, so you can see exactly what is free.
 - Watches the best central rows. You can change the zone to suit you.
